@@ -26,150 +26,141 @@ characters:
   - c
   - s
   - d
-  - l
   - p
+  - l
   - ','
-  - .
-  - b
   - q
+  - b
   - g
+  - .
   - f
   - h
   - ¬
-  - ̃
   - æ
+  - ̃
   - '&'
   - I
   - x
-  - E
   - D
   - C
   - A
+  - E
   - S
   - P
-  - v
   - N
+  - v
   - ':'
+  - ·
   - V
-  - T
   - ̀
   - M
-  - O
   - R
+  - T
   - j
-  - Q
+  - O
   - H
-  - ·
+  - Q
   - 
-  - '1'
   - ́
-  - '2'
-  - L
-  - ;
   - ᛘ
+  - ;
   - ß
-  - '?'
-  - α
   - y
-  - G
+  - '?'
+  - '1'
+  - L
+  - '2'
   - œ
-  - '3'
-  - '4'
-  - ο
-  - ι
-  - '5'
-  - ̨
-  - τ
-  - ε
+  - G
   - )
+  - '4'
+  - '3'
+  - α
+  - ο
+  - '5'
+  - ι
+  - B
   - '8'
   - F
-  - '!'
-  - μ
-  - B
-  - '6'
-  - '9'
-  - '7'
-  - υ
-  - σ
-  - ̓
-  - ρ
-  - '0'
-  - (
-  - ¶
+  - ε
   - X
-  - ̂
-  - ω
-  - λ
+  - '7'
+  - '9'
+  - '6'
+  - '0'
+  - 
+  - τ
   - ν
-  - z
-  - κ
+  - ρ
+  - μ
+  - ̨
   - ς
-  - ͂
-  - η
+  - υ
+  - (
+  - ̓
+  - '-'
+  - U
   - ̈
   - £
-  - 
-  - '-'
+  - σ
+  - κ
+  - z
+  - ̂
   - π
-  - θ
   - ꝗ
-  - ꝙ
-  - ˒
-  - ']'
-  - U
-  - δ
-  - γ
-  - "'"
-  - φ
-  - K
+  - ω
+  - λ
+  - η
+  - ͂
+  - θ
   -  
-  - χ
-  - ’
-  - Z
+  - γ
+  - δ
+  - ꝙ
   - ̧
-  - ꝰ
-  - ꝓ
-  - '*'
-  - Æ
-  - J
+  - φ
+  - "'"
   - 
+  - ꝰ
+  - χ
+  - '*'
+  - Z
+  - ꝓ
+  - Æ
+  - Y
+  - '!'
+  - ꝵ
+  - K
+  - k
+  - β
+  - ꝑ
+  - J
+  - ξ
+  - ’
+  - ']'
+  - Α
+  - ͅ
+  - ζ
   - ̔
   - »
-  - Κ
-  - k
-  - /
-  - ꝑ
-  - ͅ
-  - '|'
-  - Y
-  - ξ
-  - Α
-  - β
-  - „
-  - ꝵ
-  - Τ
-  - ζ
-  - '['
+  - ח
   - đ
   - ɇ
   - –
-  - Ι
-  - Ε
-  - ח
   - ו
   - °
-  - Σ
-  - Ꝙ
+  - Ι
+  - ¶
+  - '['
+  - '|'
   - א
   - ל
   - י
+  - Τ
   - '"'
-  - w
+  - Κ
   - ᗞ
   - Φ
-  - «
-  - Β
   - ẞ
   - ̄
   - ש
@@ -177,14 +168,13 @@ characters:
   - ב
   - ר
   - Ν
+  - Σ
+  - „
   - ❧
+  - w
   - "\x7F"
   - ᑕ
   - ᗅ
-  - ꝯ
-  - +
-  - Μ
-  - W
   mode: NFD
 description: Data for data for Paul’s exegesis.
 format: Alto-XML
@@ -210,11 +200,11 @@ title: Corpus-A
 transcription-guidelines: Our data follow SegmOnto segmentation standards (https://segmonto.github.io).
 url: https://github.com/16thExegesisDH/HTR-Corpus-C
 volume:
-- count: 3387687
+- count: 2091838
   metric: characters
-- count: 3084
+- count: 1867
   metric: files
-- count: 94868
+- count: 59417
   metric: lines
-- count: 21635
+- count: 12593
   metric: regions
