@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>109892B3_uk4nGb4kRHk2XM4M_00024.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT7" LABEL="CustomZone" DESCRIPTION="block type CustomZone"/><OtherTag ID="BT8" LABEL="DamageZone" DESCRIPTION="block type DamageZone"/><OtherTag ID="BT9" LABEL="DigitizationArtefactZone" DESCRIPTION="block type DigitizationArtefactZone"/><OtherTag ID="BT10" LABEL="DropCapitalZone" DESCRIPTION="block type DropCapitalZone"/><OtherTag ID="BT11" LABEL="GraphicZone" DESCRIPTION="block type GraphicZone"/><OtherTag ID="BT12" LABEL="MainZone" DESCRIPTION="block type MainZone"/><OtherTag ID="BT13" LABEL="MarginTextZone" DESCRIPTION="block type MarginTextZone"/><OtherTag ID="BT14" LABEL="MusicZone" DESCRIPTION="block type MusicZone"/><OtherTag ID="BT15" LABEL="NumberingZone" DESCRIPTION="block type NumberingZone"/><OtherTag ID="BT17" LABEL="QuireMarksZone" DESCRIPTION="block type QuireMarksZone"/><OtherTag ID="BT18" LABEL="RunningTitleZone" DESCRIPTION="block type RunningTitleZone"/><OtherTag ID="BT19" LABEL="SealZone" DESCRIPTION="block type SealZone"/><OtherTag ID="BT20" LABEL="StampZone" DESCRIPTION="block type StampZone"/><OtherTag ID="BT21" LABEL="TableZone" DESCRIPTION="block type TableZone"/><OtherTag ID="BT22" LABEL="TitlePageZone" DESCRIPTION="block type TitlePageZone"/><OtherTag ID="BT4086" LABEL="MainZone-Continued" DESCRIPTION="block type MainZone-Continued"/><OtherTag ID="BT4087" LABEL="MainZone-Head" DESCRIPTION="block type MainZone-Head"/><OtherTag ID="BT4088" LABEL="MainZone-P" DESCRIPTION="block type MainZone-P"/><OtherTag ID="BT4089" LABEL="MarginTextZone-Notes" DESCRIPTION="block type MarginTextZone-Notes"/><OtherTag ID="BT4090" LABEL="MarginTextZone:handwrittenAddition" DESCRIPTION="block type MarginTextZone:handwrittenAddition"/>
+    <OtherTag ID="LT7" LABEL="CustomLine" DESCRIPTION="line type CustomLine"/><OtherTag ID="LT8" LABEL="DefaultLine" DESCRIPTION="line type DefaultLine"/><OtherTag ID="LT9" LABEL="DropCapitalLine" DESCRIPTION="line type DropCapitalLine"/><OtherTag ID="LT10" LABEL="HeadingLine" DESCRIPTION="line type HeadingLine"/><OtherTag ID="LT11" LABEL="InterlinearLine" DESCRIPTION="line type InterlinearLine"/><OtherTag ID="LT12" LABEL="MusicLine" DESCRIPTION="line type MusicLine"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="1112"
+          HEIGHT="1588"
+          PHYSICAL_IMG_NR="21"
+          ID="eSc_dummypage_">
+      <PrintSpace HPOS="0"
+                  VPOS="0"
+                  WIDTH="1112"
+                  HEIGHT="1588">
+        <TextBlock HPOS="141"
+                   VPOS="61"
+                   WIDTH="765"
+                   HEIGHT="49"
+                   ID="block_1"
+                   TAGREFS="BT18">
+          <Shape><Polygon POINTS="906 61 906 110 141 110 141 61"/></Shape>
+          <TextLine ID="line_1"
+                    TAGREFS="LT8"
+                    BASELINE="142 101 444 95 909 93" 
+                    HPOS="142.0"
+                    VPOS="58.0"
+                    WIDTH="767.0"
+                    HEIGHT="58.0">
+            <Shape><Polygon POINTS="901 60 892 60 883 60 874 60 865 60 856 60 848 60 839 60 830 60 821 60 812 60 803 60 795 60 786 60 777 60 768 60 759 60 751 60 742 60 733 60 724 60 715 60 706 60 698 60 689 60 680 60 671 60 662 60 653 60 645 60 636 60 627 60 618 60 609 60 601 60 592 60 583 60 574 60 565 60 556 60 548 60 539 60 530 60 521 60 512 60 503 60 495 60 486 60 477 60 468 60 459 60 450 60 442 60 433 60 424 60 415 60 406 60 398 60 389 60 380 60 371 60 362 60 353 60 345 60 336 60 327 60 318 60 309 60 300 60 292 60 283 60 274 60 265 60 256 60 247 60 239 60 230 60 221 60 212 60 203 60 195 60 186 60 177 60 168 60 159 60 150 60 142 60 142 101 142 116 252 106 274 114 275 114 276 115 309 115 309 114 310 114 345 105 383 112 383 112 415 105 439 113 440 113 441 113 495 112 495 112 513 104 547 104 565 104 575 110 576 110 577 110 578 110 578 110 597 104 614 112 615 112 616 112 616 112 632 105 648 111 649 111 650 111 714 106 773 110 774 110 775 110 792 102 814 102 830 109 831 109 832 110 909 110 909 93 907 58 901 58 901 60"/></Shape>
+            <String CONTENT="IN EPISTOLAM PAVLIAD RO."
+                    HPOS="142.0"
+                    VPOS="58.0"
+                    WIDTH="767.0"
+                    HEIGHT="58.0"
+                    WC="0.99840580423673"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="113"
+                   VPOS="125"
+                   WIDTH="881"
+                   HEIGHT="207"
+                   ID="block_2"
+                   TAGREFS="BT4086">
+          <Shape><Polygon POINTS="994 125 994 332 113 332 113 125"/></Shape>
+          <TextLine ID="line_2"
+                    TAGREFS="LT8"
+                    BASELINE="120 167 982 155" 
+                    HPOS="119.0"
+                    VPOS="125.0"
+                    WIDTH="863.0"
+                    HEIGHT="57.0">
+            <Shape><Polygon POINTS="975 125 966 125 957 125 948 125 939 125 931 125 922 125 913 125 904 125 895 125 886 125 878 125 869 125 868 125 795 127 782 125 781 125 772 125 763 125 754 125 745 125 739 125 721 128 713 125 710 125 701 125 692 125 683 125 675 125 666 125 661 125 647 129 618 125 613 125 604 125 595 125 586 125 586 125 576 129 562 125 560 125 551 125 542 125 537 125 518 131 502 125 498 125 489 125 488 125 479 130 465 125 463 125 454 125 450 125 432 128 383 125 375 125 367 125 350 131 303 125 302 125 263 132 248 126 247 126 247 126 246 126 225 135 180 135 162 127 161 127 160 127 119 128 120 167 120 182 180 176 192 180 193 180 194 180 247 176 285 182 286 182 287 182 305 174 422 180 423 180 424 180 425 180 436 172 456 172 466 179 467 179 468 179 469 179 503 174 548 179 549 179 550 179 571 170 612 170 672 176 673 176 769 175 770 175 771 175 782 168 805 174 806 174 807 174 894 173 981 164 982 155 979 125 975 125"/></Shape>
+            <String CONTENT="iurauit in ſuis Epiſtolis. Referebat enim gloriæ dei bene"
+                    HPOS="119.0"
+                    VPOS="125.0"
+                    WIDTH="863.0"
+                    HEIGHT="57.0"
+                    WC="0.9842797350465206"></String>
+          </TextLine>
+          <TextLine ID="line_3"
+                    TAGREFS="LT8"
+                    BASELINE="121 218 981 207" 
+                    HPOS="120.0"
+                    VPOS="169.0"
+                    WIDTH="861.0"
+                    HEIGHT="66.0">
+            <Shape><Polygon POINTS="121 218 122 235 150 227 181 234 182 234 183 234 184 234 195 226 223 230 224 230 299 225 327 232 328 232 329 232 355 224 383 232 384 232 385 232 438 231 439 231 440 231 453 223 482 223 495 230 495 230 496 230 497 231 516 231 516 230 517 230 533 222 558 222 572 229 573 229 574 229 653 220 668 227 669 227 670 228 713 228 713 227 714 227 715 227 728 219 818 225 819 225 853 218 868 224 869 224 870 225 914 225 914 224 981 215 981 207 977 170 964 173 919 169 918 169 917 169 900 179 811 179 768 172 767 172 766 172 749 178 722 172 721 172 721 172 720 172 708 180 691 180 589 173 588 173 513 183 460 179 459 179 458 179 441 185 377 185 350 177 349 177 348 177 347 177 317 186 300 178 299 178 298 178 274 182 253 178 252 178 251 178 233 187 214 179 213 179 212 179 177 187 150 179 150 179 149 179 120 183 121 218"/></Shape>
+            <String CONTENT="ſentire de Paulo gentes &amp; iudæos, cuius legatione ille"
+                    HPOS="120.0"
+                    VPOS="169.0"
+                    WIDTH="861.0"
+                    HEIGHT="66.0"
+                    WC="0.9848084096555356"></String>
+          </TextLine>
+          <TextLine ID="line_4"
+                    TAGREFS="LT8"
+                    BASELINE="120 270 984 258" 
+                    HPOS="120.0"
+                    VPOS="220.0"
+                    WIDTH="864.0"
+                    HEIGHT="70.0">
+            <Shape><Polygon POINTS="120 270 120 290 150 284 180 290 180 290 311 280 416 286 417 286 418 286 419 286 431 278 450 278 463 285 464 285 465 285 465 285 564 277 616 282 616 282 668 276 735 282 736 282 788 274 837 280 838 280 920 279 984 269 984 258 982 228 931 220 931 220 930 220 929 220 916 229 877 229 860 221 859 221 858 221 796 230 775 223 774 223 773 223 729 231 687 225 686 225 639 232 616 225 615 225 614 225 613 225 593 231 569 225 568 225 567 225 549 233 489 226 488 226 488 226 473 233 409 236 360 236 347 229 346 229 345 229 345 229 285 237 264 230 263 230 262 230 210 231 172 239 150 232 150 232 149 232 120 234 120 270"/></Shape>
+            <String CONTENT="fungebatur. Sic &amp; prophetæ iurarunt, quia refert glo¬"
+                    HPOS="120.0"
+                    VPOS="220.0"
+                    WIDTH="864.0"
+                    HEIGHT="70.0"
+                    WC="0.9940235985899871"></String>
+          </TextLine>
+          <TextLine ID="line_5"
+                    TAGREFS="LT8"
+                    BASELINE="119 324 486 314 864 311" 
+                    HPOS="118.0"
+                    VPOS="271.0"
+                    WIDTH="746.0"
+                    HEIGHT="68.0">
+            <Shape><Polygon POINTS="119 324 119 334 151 339 152 339 293 330 316 337 317 337 318 337 464 333 465 333 477 326 592 325 612 332 613 332 614 332 647 327 667 329 668 329 668 329 669 329 677 323 721 329 722 329 782 329 783 329 796 322 815 329 816 329 817 329 856 328 856 328 857 328 864 322 864 311 863 280 834 280 819 271 818 271 818 271 817 271 715 282 673 274 672 274 597 283 566 276 565 276 564 276 547 284 522 278 521 278 520 278 519 278 508 286 465 286 433 278 432 278 431 278 393 279 392 279 391 279 380 287 330 280 330 280 329 280 328 280 314 289 278 284 278 284 224 290 199 283 198 283 197 283 196 283 177 290 167 283 166 283 165 283 165 283 118 292 119 324"/></Shape>
+            <String CONTENT="riæ dei &amp; noſtræ ſalutis credere uaticinijs illius."
+                    HPOS="118.0"
+                    VPOS="271.0"
+                    WIDTH="746.0"
+                    HEIGHT="68.0"
+                    WC="0.9893152807273117"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="113"
+                   VPOS="366"
+                   WIDTH="883"
+                   HEIGHT="847"
+                   ID="block_14"
+                   TAGREFS="BT4088">
+          <Shape><Polygon POINTS="996 366 996 1213 113 1213 113 586 113 366"/></Shape>
+          <TextLine ID="line_6"
+                    TAGREFS="LT8"
+                    BASELINE="210 372 893 362" 
+                    HPOS="206"
+                    VPOS="335"
+                    WIDTH="687"
+                    HEIGHT="49">
+            <Shape><Polygon POINTS="206 373 757 364 748 364 739 364 730 364 721 364 713 364 704 364 695 364 686 364 677 364 668 364 660 364 651 364 642 366 633 366 624 366 616 366 607 366 598 366 589 366 580 366 571 366 563 366 554 366 545 366 536 366 527 366 518 366 510 366 501 366 492 366 483 366 474 366 465 366 457 366 393 376 439 366 430 366 421 366 413 366 404 366 395 366 386 366 377 366 368 366 360 366 351 366 342 366 333 366 324 366 315 366 307 366 298 366 289 366 280 366 271 366 262 366 254 366 245 366 236 366 227 366 218 366 210 366 210 372 210 382 271 384 272 384 273 384 274 384 283 376 294 381 295 381 296 381 297 381 315 376 331 383 332 383 333 383 334 383 360 375 395 379 396 379 397 379 408 374 497 381 498 381 499 381 521 373 553 380 554 380 555 380 575 373 583 378 584 378 585 378 586 378 609 373 651 378 652 378 653 378 665 371 683 374 719 370 743 370 762 377 763 377 764 377 801 373 829 376 830 376 831 376 832 376 832 375 839 369 855 374 856 374 893 367 893 362 892 348 876 342 875 342 874 342 779 343 778 343 777 343 770 346 206 335"/></Shape>
+            <String CONTENT="QVEM COLO SPIRITV MEO."
+                    HPOS="206"
+                    VPOS="335"
+                    WIDTH="687"
+                    HEIGHT="49"
+                    WC="0.9979337643493306"></String>
+          </TextLine>
+          <TextLine ID="line_13"
+                    TAGREFS="LT8"
+                    BASELINE="162 424 836 413 975 416" 
+                    HPOS="161"
+                    VPOS="374"
+                    WIDTH="814"
+                    HEIGHT="68">
+            <Shape><Polygon POINTS="938 374 929 374 920 374 911 374 902 374 894 374 885 374 878 374 877 374 876 374 875 374 860 383 840 383 744 375 743 375 743 375 715 386 683 386 663 376 662 376 661 376 661 376 630 386 599 378 598 378 597 378 596 378 595 378 588 383 562 378 561 378 511 386 478 379 477 379 476 379 448 389 405 389 357 381 356 381 355 381 354 381 338 391 320 391 295 382 294 382 293 382 293 382 292 382 278 391 247 384 182 383 181 383 180 383 161 392 162 424 162 433 202 442 203 442 204 442 222 434 263 438 264 438 265 438 285 431 332 431 346 439 347 439 348 439 349 439 350 439 377 430 439 438 440 438 441 438 471 428 493 433 494 433 550 428 586 434 587 434 588 434 604 426 632 426 650 434 651 434 652 434 695 426 708 435 709 435 710 435 711 435 761 431 773 434 773 434 774 434 775 434 796 426 813 434 814 434 815 434 849 428 869 433 870 433 871 433 911 428 974 431 975 416 974 382 940 374 938 374"/></Shape>
+            <String CONTENT="Spiritu deo ſeruiendum est, non in ueſtibus, caluitio,"
+                    HPOS="161"
+                    VPOS="374"
+                    WIDTH="814"
+                    HEIGHT="68"
+                    WC="0.9946371261720304"></String>
+          </TextLine>
+          <TextLine ID="line_14"
+                    TAGREFS="LT8"
+                    BASELINE="120 477 543 468 981 464" 
+                    HPOS="119"
+                    VPOS="426"
+                    WIDTH="862"
+                    HEIGHT="68">
+            <Shape><Polygon POINTS="120 477 120 494 142 485 234 492 235 492 236 492 237 492 251 482 359 482 396 489 397 489 398 489 413 484 427 488 428 488 428 489 466 489 466 488 467 488 479 483 491 487 492 487 493 487 494 487 495 487 503 483 558 485 559 485 588 479 638 486 639 486 740 475 800 475 816 483 817 483 818 484 856 484 856 483 857 483 858 483 871 474 926 479 927 479 928 479 939 475 956 481 957 481 958 481 981 478 981 464 979 435 924 426 924 426 923 426 895 435 801 427 800 427 799 427 782 436 736 438 710 429 709 429 691 429 690 429 689 429 688 429 674 439 614 430 613 430 544 432 543 432 542 432 528 441 502 435 501 435 500 435 488 441 472 438 471 438 420 442 406 434 405 434 405 434 367 434 366 434 320 434 319 434 300 443 283 438 282 438 281 438 240 442 204 436 203 436 202 436 202 436 188 445 149 441 148 441 119 446 120 477"/></Shape>
+            <String CONTENT="aut eſcarum delectu, quemadmodum faciunt hypocritæ."
+                    HPOS="119"
+                    VPOS="426"
+                    WIDTH="862"
+                    HEIGHT="68"
+                    WC="0.9994736325507071"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_10ff6473"
+                    TAGREFS="LT8"
+                    BASELINE="131 527 981 516" 
+                    HPOS="128"
+                    VPOS="513"
+                    WIDTH="852"
+                    HEIGHT="33">
+            <Shape><Polygon POINTS="128 524 129 542 197 546 213 538 275 545 285 535 391 535 411 543 509 533 561 541 636 531 770 538 791 529 885 537 980 528 980 514 975 513"/></Shape>
+            <String CONTENT="Qlsiuxaarumlanea uenadefra lujef"
+                    HPOS="128"
+                    VPOS="513"
+                    WIDTH="852"
+                    HEIGHT="33"
+                    WC="0.9882706236094236"></String>
+          </TextLine>
+          <TextLine ID="line_16"
+                    TAGREFS="LT8"
+                    BASELINE="131 579 976 568" 
+                    HPOS="128"
+                    VPOS="566"
+                    WIDTH="847"
+                    HEIGHT="29">
+            <Shape><Polygon POINTS="962 566 128 575 129 595 341 586 446 592 489 584 516 591 553 583 639 590 667 582 673 588 851 587 869 579 974 584 975 567 962 566"/></Shape>
+            <String CONTENT="rala Mlaaaderdrde dun maa daauraa euavan"
+                    HPOS="128"
+                    VPOS="566"
+                    WIDTH="847"
+                    HEIGHT="29"
+                    WC="0.9833668813109397"></String>
+          </TextLine>
+          <TextLine ID="line_17"
+                    TAGREFS="LT8"
+                    BASELINE="131 633 433 624 984 619" 
+                    HPOS="128"
+                    VPOS="616"
+                    WIDTH="855"
+                    HEIGHT="31">
+            <Shape><Polygon POINTS="975 616 432 620 128 629 129 643 304 640 368 647 414 637 479 645 499 636 526 643 556 636 587 644 607 635 677 643 698 633 706 640 741 633 751 641 982 637 983 617 975 616"/></Shape>
+            <String CONTENT="ane dpoſtoulsnoa,aquajamualaacanep,Te"
+                    HPOS="128"
+                    VPOS="616"
+                    WIDTH="855"
+                    HEIGHT="31"
+                    WC="0.9823810329308381"></String>
+          </TextLine>
+          <TextLine ID="line_18"
+                    TAGREFS="LT8"
+                    BASELINE="126 682 982 669" 
+                    HPOS="125"
+                    VPOS="630"
+                    WIDTH="857"
+                    HEIGHT="72">
+            <Shape><Polygon POINTS="126 682 126 702 162 702 162 701 163 701 186 692 294 699 295 699 296 699 319 690 373 695 374 695 412 689 533 691 534 691 561 687 584 694 585 694 586 695 627 695 627 694 628 694 656 685 685 693 686 693 687 693 688 693 723 684 736 692 737 692 738 692 739 692 773 685 840 690 841 690 982 687 982 669 981 639 949 630 948 630 947 630 946 630 912 639 802 635 801 635 737 642 713 634 712 634 711 634 710 634 685 643 640 635 639 635 586 636 586 636 585 636 577 641 552 636 551 636 550 636 523 645 472 637 471 637 470 637 451 646 385 639 384 639 383 639 383 639 369 648 349 649 293 649 240 641 239 641 238 641 222 650 207 650 194 643 193 643 192 643 191 643 179 647 134 643 133 643 132 643 131 643 125 647 126 682"/></Shape>
+            <String CONTENT="ſpiritu ſeruimus deo, Deinde ſubiungit, in Euangelio"
+                    HPOS="125"
+                    VPOS="630"
+                    WIDTH="857"
+                    HEIGHT="72"
+                    WC="0.9974195280900369"></String>
+          </TextLine>
+          <TextLine ID="line_19"
+                    TAGREFS="LT8"
+                    BASELINE="129 733 412 734 980 722" 
+                    HPOS="127"
+                    VPOS="678"
+                    WIDTH="852"
+                    HEIGHT="74">
+            <Shape><Polygon POINTS="128 731 128 752 164 746 197 752 214 743 293 751 337 742 379 750 393 741 450 747 485 739 524 747 546 738 627 746 713 743 725 735 792 743 806 734 818 742 840 734 871 742 978 733 979 721 975 684 933 686 917 680 901 686 882 678 840 688 798 680 736 689 710 681 685 690 646 682 626 692 549 684 536 694 480 694 463 685 418 686 409 694 323 688 292 698 185 698 165 690 127 696 128 731"/></Shape>
+            <String CONTENT="filij, Euangeliũ ut dictum est, potißimũ reſpicit diuinas"
+                    HPOS="127"
+                    VPOS="678"
+                    WIDTH="852"
+                    HEIGHT="74"
+                    WC="0.9862822516489838"></String>
+          </TextLine>
+          <TextLine ID="line_20"
+                    TAGREFS="LT8"
+                    BASELINE="132 786 980 772" 
+                    HPOS="129"
+                    VPOS="730"
+                    WIDTH="850"
+                    HEIGHT="73">
+            <Shape><Polygon POINTS="131 784 131 803 194 795 232 801 255 794 292 801 303 792 336 799 385 791 446 799 469 790 500 797 567 788 688 795 724 786 755 795 808 795 832 784 877 792 979 791 979 771 976 739 889 730 876 739 844 731 823 739 766 734 742 741 725 733 638 743 599 735 581 745 516 745 492 737 467 746 450 738 418 745 393 738 365 747 336 741 268 749 225 741 210 750 129 750 131 784"/></Shape>
+            <String CONTENT="promißiones. Proinde deo in Euangelio filij eius ſerui¬"
+                    HPOS="129"
+                    VPOS="730"
+                    WIDTH="850"
+                    HEIGHT="73"
+                    WC="0.9879264116287232"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_e1053232"
+                    TAGREFS="LT8"
+                    BASELINE="121 838 420 830 977 824" 
+                    HPOS="119"
+                    VPOS="821"
+                    WIDTH="857"
+                    HEIGHT="33">
+            <Shape><Polygon POINTS="966 821 542 825 185 833 132 833 128 821 119 821 120 848 201 854 217 846 295 853 301 845 381 852 420 844 496 849 526 842 554 849 644 840 720 846 830 838 975 842 976 823 966 821"/></Shape>
+            <String CONTENT="mia-an promprone, per ſeaum noeujaela, eaempeu"
+                    HPOS="119"
+                    VPOS="821"
+                    WIDTH="857"
+                    HEIGHT="33"
+                    WC="0.928614801686743"></String>
+          </TextLine>
+          <TextLine ID="line_22"
+                    TAGREFS="LT8"
+                    BASELINE="124 889 982 875" 
+                    HPOS="123"
+                    VPOS="838"
+                    WIDTH="859"
+                    HEIGHT="67">
+            <Shape><Polygon POINTS="124 889 124 905 319 904 320 904 338 896 390 903 391 903 500 893 591 894 601 899 602 899 603 899 670 891 718 891 730 897 731 897 732 897 858 890 916 894 917 894 918 894 933 886 967 891 968 891 969 891 982 885 982 875 979 845 924 845 912 839 911 839 910 839 832 846 823 840 822 840 821 840 766 838 766 838 712 848 607 841 606 841 605 841 604 841 593 849 569 850 560 845 559 845 558 845 500 843 499 843 498 843 480 849 451 845 450 845 413 853 367 846 366 846 365 846 336 855 256 855 242 847 241 847 240 847 240 847 202 848 201 848 176 857 149 849 148 849 147 849 123 852 124 889"/></Shape>
+            <String CONTENT="beati ſenis, grata, &amp; indubitata fide amplectimur, Hoc"
+                    HPOS="123"
+                    VPOS="838"
+                    WIDTH="859"
+                    HEIGHT="67"
+                    WC="0.9917372641740022"></String>
+          </TextLine>
+          <TextLine ID="line_23"
+                    TAGREFS="LT8"
+                    BASELINE="123 941 490 932 983 926" 
+                    HPOS="122"
+                    VPOS="890"
+                    WIDTH="861"
+                    HEIGHT="65">
+            <Shape><Polygon POINTS="123 941 123 950 157 955 158 955 196 950 219 955 220 955 221 955 222 955 246 947 281 954 282 954 342 945 387 952 388 952 427 951 428 951 442 943 487 951 488 951 548 941 649 941 671 947 672 947 673 948 701 948 701 947 702 947 703 947 715 939 775 945 776 945 812 939 838 944 839 944 888 939 895 943 896 943 897 943 898 943 982 941 983 926 981 897 912 891 911 891 910 891 891 897 865 890 864 890 864 890 811 898 798 891 797 891 760 891 759 891 758 891 735 898 696 894 695 894 650 902 598 896 597 896 596 896 584 903 540 904 518 896 518 896 493 896 492 896 455 905 386 906 367 898 366 898 365 898 326 907 291 902 290 902 245 907 229 900 228 900 227 900 226 900 225 900 210 910 186 910 172 902 171 902 150 902 150 902 149 902 122 910 123 941"/></Shape>
+            <String CONTENT="est enim opus dei, ut credamus in eũ quem ille miſit. Ser¬"
+                    HPOS="122"
+                    VPOS="890"
+                    WIDTH="861"
+                    HEIGHT="65"
+                    WC="0.9911654864327383"></String>
+          </TextLine>
+          <TextLine ID="line_24"
+                    TAGREFS="LT8"
+                    BASELINE="125 992 983 977" 
+                    HPOS="123"
+                    VPOS="939"
+                    WIDTH="860"
+                    HEIGHT="68">
+            <Shape><Polygon POINTS="125 992 125 1004 247 1007 247 1007 248 1007 249 1007 260 1000 437 997 476 1003 477 1003 478 1003 500 996 566 1002 567 1002 568 1002 581 996 635 1000 636 1000 676 995 686 999 687 999 688 999 780 998 850 996 882 989 931 996 931 996 932 996 951 988 983 987 983 977 981 941 916 939 916 939 915 939 914 939 901 948 879 949 847 949 824 941 823 941 822 941 821 941 801 946 703 943 702 943 701 943 690 949 656 943 655 943 654 943 626 952 578 944 577 944 576 944 559 953 504 946 503 946 503 946 475 955 387 949 386 949 324 958 292 950 291 950 290 950 289 950 270 959 224 959 157 952 156 952 155 952 123 960 125 992"/></Shape>
+            <String CONTENT="uimus &amp; deo in Euangelio, dum illud fratribus noſtris"
+                    HPOS="123"
+                    VPOS="939"
+                    WIDTH="860"
+                    HEIGHT="68"
+                    WC="0.9877709881314691"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_f31293ad"
+                    TAGREFS="LT8"
+                    BASELINE="138 1044 379 1037 983 1030" 
+                    HPOS="136"
+                    VPOS="992"
+                    WIDTH="846"
+                    HEIGHT="67">
+            <Shape><Polygon POINTS="137 1042 137 1059 262 1057 270 1050 324 1057 337 1049 422 1056 553 1048 618 1053 656 1045 712 1052 742 1044 765 1050 837 1042 979 1046 982 1029 979 999 844 992 834 999 792 993 786 1000 706 995 695 1001 604 996 548 1003 538 996 532 996 521 1004 499 997 463 1004 422 999 415 1005 136 1004 137 1042"/></Shape>
+            <String CONTENT="ignorantibus communicamus. Non uult enim dominus"
+                    HPOS="136"
+                    VPOS="992"
+                    WIDTH="846"
+                    HEIGHT="67"
+                    WC="0.9876199426750342"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_31e42421"
+                    TAGREFS="LT8"
+                    BASELINE="124 1096 623 1085 982 1083" 
+                    HPOS="121"
+                    VPOS="1081"
+                    WIDTH="859"
+                    HEIGHT="34">
+            <Shape><Polygon POINTS="969 1081 624 1081 121 1093 123 1107 186 1115 203 1106 217 1112 278 1104 434 1111 464 1102 565 1108 591 1101 627 1107 635 1099 742 1106 900 1103 909 1094 939 1102 980 1097 980 1082 969 1081"/></Shape>
+            <String CONTENT="dnddadarequatpaauos jue nada joyaRer"
+                    HPOS="121"
+                    VPOS="1081"
+                    WIDTH="859"
+                    HEIGHT="34"
+                    WC="0.9766140985820029"></String>
+          </TextLine>
+          <TextLine ID="line_28"
+                    TAGREFS="LT8"
+                    BASELINE="127 1147 601 1137 982 1133" 
+                    HPOS="125"
+                    VPOS="1094"
+                    WIDTH="857"
+                    HEIGHT="70">
+            <Shape><Polygon POINTS="127 1147 127 1160 286 1164 287 1164 338 1158 379 1163 380 1163 413 1155 486 1154 524 1160 525 1160 558 1153 576 1159 577 1159 578 1159 578 1159 592 1153 638 1159 638 1159 691 1151 736 1155 737 1155 768 1150 781 1156 781 1156 782 1156 895 1154 896 1154 912 1148 982 1153 982 1133 979 1103 901 1103 885 1094 884 1094 883 1094 855 1094 854 1094 853 1094 852 1094 840 1103 826 1095 825 1095 807 1095 806 1095 805 1095 783 1107 723 1107 691 1097 691 1097 690 1097 638 1098 637 1098 636 1098 618 1108 573 1100 572 1100 571 1100 571 1100 555 1110 525 1110 510 1101 509 1101 508 1101 485 1101 484 1101 444 1101 443 1101 423 1110 375 1108 374 1108 373 1108 372 1108 362 1114 314 1114 259 1105 258 1105 257 1105 236 1113 208 1110 207 1110 125 1116 127 1147"/></Shape>
+            <String CONTENT="mum nostrum, per illud ei lucrifaciamus, illud́ cum"
+                    HPOS="125"
+                    VPOS="1094"
+                    WIDTH="857"
+                    HEIGHT="70"
+                    WC="0.9880246978539687"></String>
+          </TextLine>
+          <TextLine ID="line_29"
+                    TAGREFS="LT8"
+                    BASELINE="131 1198 430 1192" 
+                    HPOS="129"
+                    VPOS="1154"
+                    WIDTH="301"
+                    HEIGHT="65">
+            <Shape><Polygon POINTS="131 1198 131 1217 175 1219 176 1219 177 1219 188 1213 202 1218 203 1218 204 1218 228 1213 238 1217 239 1217 240 1217 280 1211 311 1216 312 1216 360 1215 361 1215 372 1210 393 1214 394 1214 430 1207 430 1192 428 1162 354 1163 349 1159 349 1158 348 1158 347 1158 296 1154 295 1154 294 1154 263 1163 234 1158 233 1158 174 1167 162 1157 161 1157 160 1157 129 1157 131 1198"/></Shape>
+            <String CONTENT="fœnore referamus."
+                    HPOS="129"
+                    VPOS="1154"
+                    WIDTH="301"
+                    HEIGHT="65"
+                    WC="0.9769220562542186"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="349"
+                   VPOS="1208"
+                   WIDTH="407"
+                   HEIGHT="46"
+                   ID="block_9"
+                   TAGREFS="BT4087">
+          <Shape><Polygon POINTS="756 1208 756 1254 349 1254 349 1208"/></Shape>
+          <TextLine ID="line_32"
+                    TAGREFS="LT8"
+                    BASELINE="355 1243 754 1238" 
+                    HPOS="354.0"
+                    VPOS="1208.0"
+                    WIDTH="400.0"
+                    HEIGHT="48.0">
+            <Shape><Polygon POINTS="698 1208 690 1208 681 1208 672 1208 663 1208 654 1208 646 1208 637 1208 628 1208 619 1208 610 1208 601 1208 593 1208 584 1208 575 1208 566 1208 557 1208 548 1208 540 1208 531 1208 522 1208 513 1208 504 1208 495 1208 487 1208 478 1208 472 1208 465 1209 460 1208 460 1208 451 1208 443 1208 435 1208 423 1212 415 1208 407 1208 403 1208 399 1211 376 1208 372 1208 363 1208 359 1208 354 1212 355 1243 355 1249 369 1256 370 1256 371 1256 372 1256 388 1250 420 1256 421 1256 461 1249 489 1253 490 1253 491 1253 492 1253 500 1248 528 1254 529 1254 530 1254 542 1248 556 1253 557 1253 558 1254 618 1254 618 1253 619 1253 620 1253 620 1252 621 1252 623 1249 638 1252 638 1252 639 1252 640 1252 653 1247 683 1252 683 1252 684 1252 685 1252 696 1245 753 1250 754 1238 751 1208 701 1208 698 1208"/></Shape>
+            <String CONTENT="VOLENTE DEO."
+                    HPOS="354.0"
+                    VPOS="1208.0"
+                    WIDTH="400.0"
+                    HEIGHT="48.0"
+                    WC="0.9997025529543558"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="117"
+                   VPOS="1257"
+                   WIDTH="872"
+                   HEIGHT="210"
+                   ID="block_10"
+                   TAGREFS="BT4088">
+          <Shape><Polygon POINTS="989 1257 989 1467 117 1467 117 1257"/></Shape>
+          <TextLine ID="line_33"
+                    TAGREFS="LT8"
+                    BASELINE="206 1298 657 1289 977 1291" 
+                    HPOS="205.0"
+                    VPOS="1257.0"
+                    WIDTH="772.0"
+                    HEIGHT="57.0">
+            <Shape><Polygon POINTS="929 1257 920 1257 911 1257 907 1257 841 1261 810 1257 805 1257 796 1257 788 1257 776 1260 766 1257 761 1257 752 1257 743 1257 735 1257 726 1257 717 1257 712 1257 706 1260 667 1257 664 1257 655 1257 653 1257 641 1264 591 1258 590 1258 589 1258 571 1263 553 1258 552 1258 551 1258 550 1258 534 1265 505 1261 504 1261 503 1261 487 1265 443 1258 442 1258 441 1258 428 1262 375 1258 375 1258 374 1258 373 1258 359 1267 258 1260 257 1260 256 1260 255 1260 243 1268 230 1262 229 1262 228 1262 227 1262 205 1269 206 1298 206 1314 244 1307 283 1313 284 1313 285 1313 315 1303 365 1303 428 1303 436 1308 437 1308 438 1308 439 1308 440 1308 453 1304 480 1310 481 1310 583 1310 655 1301 691 1306 692 1306 693 1306 713 1300 730 1307 731 1307 732 1307 733 1307 760 1299 840 1299 871 1306 871 1306 951 1301 976 1305 977 1291 976 1261 930 1257 929 1257"/></Shape>
+            <String CONTENT="Annota ex hoc loco, quomodo nulli certo operi,"
+                    HPOS="205.0"
+                    VPOS="1257.0"
+                    WIDTH="772.0"
+                    HEIGHT="57.0"
+                    WC="0.9700955826303234"></String>
+          </TextLine>
+          <TextLine ID="line_34"
+                    TAGREFS="LT8"
+                    BASELINE="122 1349 553 1341 984 1341" 
+                    HPOS="121.0"
+                    VPOS="1303.0"
+                    WIDTH="863.0"
+                    HEIGHT="64.0">
+            <Shape><Polygon POINTS="122 1349 122 1367 169 1362 212 1366 213 1366 214 1366 215 1366 224 1361 247 1365 247 1365 248 1365 268 1358 296 1358 310 1365 311 1365 312 1365 346 1360 384 1364 385 1364 386 1364 401 1358 415 1363 416 1363 417 1364 503 1364 503 1363 540 1355 600 1355 788 1361 789 1361 819 1354 832 1360 833 1360 834 1360 834 1360 850 1353 930 1353 968 1359 969 1359 969 1359 984 1352 984 1341 982 1311 930 1312 909 1303 908 1303 888 1303 887 1303 886 1303 867 1307 832 1303 831 1303 830 1303 812 1313 784 1309 783 1309 743 1314 711 1312 696 1304 695 1304 694 1304 693 1304 692 1304 685 1309 628 1305 627 1305 626 1305 625 1305 616 1310 580 1306 579 1306 578 1306 559 1316 489 1310 488 1310 488 1310 462 1317 449 1311 448 1311 447 1311 416 1316 388 1308 387 1308 386 1308 362 1312 313 1308 312 1308 287 1309 286 1309 260 1319 121 1319 122 1349"/></Shape>
+            <String CONTENT="quantumuis ſancto, nos oportet obſtringi, præſertim in"
+                    HPOS="121.0"
+                    VPOS="1303.0"
+                    WIDTH="863.0"
+                    HEIGHT="64.0"
+                    WC="0.9870211967715511"></String>
+          </TextLine>
+          <TextLine ID="line_35"
+                    TAGREFS="LT8"
+                    BASELINE="122 1398 985 1389" 
+                    HPOS="121.0"
+                    VPOS="1353.0"
+                    WIDTH="864.0"
+                    HEIGHT="62.0">
+            <Shape><Polygon POINTS="122 1398 124 1415 131 1411 194 1415 195 1415 195 1415 222 1408 380 1414 381 1414 382 1414 398 1406 445 1406 453 1410 454 1410 455 1410 456 1410 457 1410 468 1405 556 1405 584 1411 585 1411 586 1411 586 1411 597 1404 638 1403 811 1409 811 1409 922 1408 923 1408 932 1403 961 1408 962 1408 963 1408 985 1400 985 1389 983 1358 945 1362 930 1353 929 1353 928 1353 899 1353 898 1353 897 1353 872 1363 819 1359 818 1359 787 1363 770 1355 769 1355 743 1355 743 1355 638 1365 625 1358 624 1358 577 1356 576 1356 540 1362 483 1359 482 1359 481 1359 453 1367 423 1358 422 1358 383 1358 382 1358 381 1358 352 1369 296 1369 268 1361 267 1361 266 1361 265 1361 242 1370 121 1370 122 1398"/></Shape>
+            <String CONTENT="negocio Euangelico, ac miniſterio uerbi, quemadmo¬"
+                    HPOS="121.0"
+                    VPOS="1353.0"
+                    WIDTH="864.0"
+                    HEIGHT="62.0"
+                    WC="0.9980363297462463"></String>
+          </TextLine>
+          <TextLine ID="line_36"
+                    TAGREFS="LT8"
+                    BASELINE="129 1454 182 1449 429 1445 977 1443" 
+                    HPOS="129.0"
+                    VPOS="1443.0"
+                    WIDTH="848.0"
+                    HEIGHT="11.0">
+            <String CONTENT="du, vetitus est Apostolus in Asia loqui verbum domini"
+                    HPOS="129.0"
+                    VPOS="1443.0"
+                    WIDTH="848.0"
+                    HEIGHT="11.0"
+                    ></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="0"
+                   VPOS="493"
+                   WIDTH="109"
+                   HEIGHT="165"
+                   ID="block_5"
+                   TAGREFS="BT4089">
+          <Shape><Polygon POINTS="109 493 109 658 0 658 0 493"/></Shape>
+          <TextLine ID="line_7"
+                    TAGREFS="LT8"
+                    BASELINE="8 530 108 527" 
+                    HPOS="0"
+                    VPOS="494"
+                    WIDTH="108"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="0 502 65 494 107 495 108 539 0 540"/></Shape>
+            <String CONTENT="uc.j7:"
+                    HPOS="0"
+                    VPOS="494"
+                    WIDTH="108"
+                    HEIGHT="46"
+                    WC="0.9701593816280365"></String>
+          </TextLine>
+          <TextLine ID="line_8"
+                    TAGREFS="LT8"
+                    BASELINE="8 578 108 579" 
+                    HPOS="6"
+                    VPOS="550"
+                    WIDTH="101"
+                    HEIGHT="45">
+            <Shape><Polygon POINTS="7 576 6 594 104 595 107 578 103 550 7 550 7 576"/></Shape>
+            <String CONTENT="pan. 4."
+                    HPOS="6"
+                    VPOS="550"
+                    WIDTH="101"
+                    HEIGHT="45"
+                    WC="0.9995397925376892"></String>
+          </TextLine>
+          <TextLine ID="line_9"
+                    TAGREFS="LT8"
+                    BASELINE="0 633 108 633" 
+                    HPOS="0"
+                    VPOS="591"
+                    WIDTH="108"
+                    HEIGHT="60">
+            <Shape><Polygon POINTS="0 599 42 591 45 591 81 599 108 597 108 642 82 650 80 650 28 651 0 651"/></Shape>
+            <String CONTENT="hil.3."
+                    HPOS="0"
+                    VPOS="591"
+                    WIDTH="108"
+                    HEIGHT="60"
+                    WC="0.9919882218043009"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="0"
+                   VPOS="698"
+                   WIDTH="118"
+                   HEIGHT="165"
+                   ID="block_6"
+                   TAGREFS="BT4089">
+          <Shape><Polygon POINTS="118 698 118 863 0 863 0 698"/></Shape>
+          <TextLine ID="line_10"
+                    TAGREFS="LT8"
+                    BASELINE="0 737 115 733" 
+                    HPOS="0"
+                    VPOS="695"
+                    WIDTH="115"
+                    HEIGHT="58">
+            <Shape><Polygon POINTS="0 753 0 696 50 695 52 695 68 701 101 695 102 695 114 697 115 749 102 748 30 751"/></Shape>
+            <String CONTENT="tuãgeli¬"
+                    HPOS="0"
+                    VPOS="695"
+                    WIDTH="115"
+                    HEIGHT="58"
+                    WC="0.9959508114390903"></String>
+          </TextLine>
+          <TextLine ID="line_11"
+                    TAGREFS="LT8"
+                    BASELINE="6 787 115 786" 
+                    HPOS="3"
+                    VPOS="749"
+                    WIDTH="110"
+                    HEIGHT="56">
+            <Shape><Polygon POINTS="5 786 5 805 112 804 113 784 109 749 3 755 5 786"/></Shape>
+            <String CONTENT="m quid"
+                    HPOS="3"
+                    VPOS="749"
+                    WIDTH="110"
+                    HEIGHT="56"
+                    WC="0.9866410692532858"></String>
+          </TextLine>
+          <TextLine ID="line_12"
+                    TAGREFS="LT8"
+                    BASELINE="7 839 115 838" 
+                    HPOS="5"
+                    VPOS="797"
+                    WIDTH="108"
+                    HEIGHT="69">
+            <Shape><Polygon POINTS="6 838 6 866 113 857 113 837 109 799 59 804 26 797 25 797 23 797 5 804 6 838"/></Shape>
+            <String CONTENT="efpicial"
+                    HPOS="5"
+                    VPOS="797"
+                    WIDTH="108"
+                    HEIGHT="69"
+                    WC="0.9221626296639442"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="0"
+                   VPOS="1009"
+                   WIDTH="115"
+                   HEIGHT="111"
+                   ID="block_8"
+                   TAGREFS="BT4089">
+          <Shape><Polygon POINTS="115 1009 115 1120 0 1120 0 1009"/></Shape>
+          <TextLine ID="line_30"
+                    TAGREFS="LT8"
+                    BASELINE="34 1046 112 1044" 
+                    HPOS="31"
+                    VPOS="1016"
+                    WIDTH="80"
+                    HEIGHT="55">
+            <Shape><Polygon POINTS="33 1045 33 1065 63 1071 64 1071 111 1062 111 1042 107 1016 31 1016 33 1045"/></Shape>
+            <String CONTENT="m.4."
+                    HPOS="31"
+                    VPOS="1016"
+                    WIDTH="80"
+                    HEIGHT="55"
+                    WC="0.9855822175741196"></String>
+          </TextLine>
+          <TextLine ID="line_31"
+                    TAGREFS="LT8"
+                    BASELINE="38 1098 112 1096" 
+                    HPOS="35"
+                    VPOS="1059"
+                    WIDTH="76"
+                    HEIGHT="52">
+            <Shape><Polygon POINTS="37 1097 37 1111 111 1111 111 1095 108 1069 66 1059 64 1059 63 1059 35 1069 37 1097"/></Shape>
+            <String CONTENT="n.6."
+                    HPOS="35"
+                    VPOS="1059"
+                    WIDTH="76"
+                    HEIGHT="52"
+                    WC="0.9997508078813553"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="0"
+                   VPOS="1422"
+                   WIDTH="99"
+                   HEIGHT="50"
+                   ID="block_11"
+                   TAGREFS="BT4089">
+          <Shape><Polygon POINTS="99 1422 99 1472 0 1472 0 1422"/></Shape>
+          <TextLine ID="line_37"
+                    TAGREFS="LT8"
+                    BASELINE="15 1457 102 1456 110 1455" 
+                    HPOS="13"
+                    VPOS="1414"
+                    WIDTH="96"
+                    HEIGHT="78">
+            <Shape><Polygon POINTS="92 1422 88 1422 79 1422 66 1422 52 1422 39 1422 26 1422 13 1422 14 1456 14 1492 109 1482 109 1454 101 1414 92 1419 92 1422"/></Shape>
+            <String CONTENT="ct.is."
+                    HPOS="13"
+                    VPOS="1414"
+                    WIDTH="96"
+                    HEIGHT="78"
+                    WC="0.9838094214598337"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="742"
+                   VPOS="1464"
+                   WIDTH="240"
+                   HEIGHT="46"
+                   ID="block_12"
+                   TAGREFS="BT17">
+          <Shape><Polygon POINTS="982 1464 982 1510 742 1510 742 1464"/></Shape>
+          <TextLine ID="line_38"
+                    TAGREFS="LT8"
+                    BASELINE="743 1496 979 1496" 
+                    HPOS="743.0"
+                    VPOS="1464.0"
+                    WIDTH="236.0"
+                    HEIGHT="56.0">
+            <Shape><Polygon POINTS="918 1464 917 1464 903 1469 857 1465 856 1465 835 1469 829 1464 823 1464 814 1464 805 1464 796 1464 788 1464 779 1464 770 1464 767 1464 761 1470 743 1470 743 1496 744 1520 772 1511 783 1518 784 1518 785 1518 786 1518 787 1518 788 1518 788 1517 796 1511 817 1511 832 1520 833 1520 834 1520 834 1520 873 1519 874 1519 875 1519 888 1511 906 1511 922 1520 923 1520 924 1520 924 1520 979 1513 979 1496 979 1470 919 1464 918 1464"/></Shape>
+            <String CONTENT="in Macedonia"
+                    HPOS="743.0"
+                    VPOS="1464.0"
+                    WIDTH="236.0"
+                    HEIGHT="56.0"
+                    WC="0.99838853875796"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="196"
+                   VPOS="334"
+                   WIDTH="709"
+                   HEIGHT="47"
+                   ID="block_3"
+                   TAGREFS="BT4087">
+          <Shape><Polygon POINTS="905 334 905 381 196 381 196 334"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="0"
+                   VPOS="499"
+                   WIDTH="102"
+                   HEIGHT="46"
+                   ID="block_4"
+                   TAGREFS="BT4089">
+          <Shape><Polygon POINTS="102 499 102 545 0 545 0 499"/></Shape>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

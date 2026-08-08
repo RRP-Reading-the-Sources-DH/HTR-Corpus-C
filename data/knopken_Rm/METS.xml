@@ -1,0 +1,58 @@
+<mets xmlns="http://www.loc.gov/METS/" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <fileSec>
+    
+    <fileGrp USE="export">
+      
+        <file ID="export1">
+          <FLocat xlink:href="109892B3_uk4nGb4kRHdUzWv5_00023.xml"/>
+        </file>
+      
+        <file ID="export2">
+          <FLocat xlink:href="109892B3_uk4nGb4kRHHrQ2VF_00020.xml"/>
+        </file>
+      
+        <file ID="export3">
+          <FLocat xlink:href="109892B3_uk4nGb4kRHk2XM4M_00024.xml"/>
+        </file>
+      
+        <file ID="export4">
+          <FLocat xlink:href="109892B3_uk4nGb4kRHQPvrdX_00021.xml"/>
+        </file>
+      
+        <file ID="export5">
+          <FLocat xlink:href="109892B3_uk4nGb4kRHra4BCd_00025.xml"/>
+        </file>
+      
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="physical">
+    <div TYPE="document">
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export1"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export2"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export3"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export4"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export5"/>
+      </div>
+      
+    </div>
+  </structMap>
+</mets>
