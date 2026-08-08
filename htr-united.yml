@@ -1,0 +1,220 @@
+authors:
+- name: Floriane
+  orcid: 0009-0005-9944-035X
+  roles:
+  - transcriber
+  - project-manager
+  - quality-control
+  surname: Goy
+- name: Beatrice
+  roles:
+  - transcriber
+  - quality-control
+  surname: Dupuis
+characters:
+  members:
+  - i
+  - e
+  - u
+  - t
+  - a
+  - n
+  - o
+  - r
+  - m
+  - ſ
+  - c
+  - s
+  - d
+  - l
+  - p
+  - ','
+  - .
+  - b
+  - q
+  - g
+  - f
+  - h
+  - ¬
+  - ̃
+  - æ
+  - '&'
+  - I
+  - x
+  - E
+  - D
+  - C
+  - A
+  - S
+  - P
+  - v
+  - N
+  - ':'
+  - V
+  - T
+  - ̀
+  - M
+  - O
+  - R
+  - j
+  - Q
+  - H
+  - ·
+  - 
+  - '1'
+  - ́
+  - '2'
+  - L
+  - ;
+  - ᛘ
+  - ß
+  - '?'
+  - α
+  - y
+  - G
+  - œ
+  - '3'
+  - '4'
+  - ο
+  - ι
+  - '5'
+  - ̨
+  - τ
+  - ε
+  - )
+  - '8'
+  - F
+  - '!'
+  - μ
+  - B
+  - '6'
+  - '9'
+  - '7'
+  - υ
+  - σ
+  - ̓
+  - ρ
+  - '0'
+  - (
+  - ¶
+  - X
+  - ̂
+  - ω
+  - λ
+  - ν
+  - z
+  - κ
+  - ς
+  - ͂
+  - η
+  - ̈
+  - £
+  - 
+  - '-'
+  - π
+  - θ
+  - ꝗ
+  - ꝙ
+  - ˒
+  - ']'
+  - U
+  - δ
+  - γ
+  - "'"
+  - φ
+  - K
+  -  
+  - χ
+  - ’
+  - Z
+  - ̧
+  - ꝰ
+  - ꝓ
+  - '*'
+  - Æ
+  - J
+  - 
+  - ̔
+  - »
+  - Κ
+  - k
+  - /
+  - ꝑ
+  - ͅ
+  - '|'
+  - Y
+  - ξ
+  - Α
+  - β
+  - „
+  - ꝵ
+  - Τ
+  - ζ
+  - '['
+  - đ
+  - ɇ
+  - –
+  - Ι
+  - Ε
+  - ח
+  - ו
+  - °
+  - Σ
+  - Ꝙ
+  - א
+  - ל
+  - י
+  - '"'
+  - w
+  - ᗞ
+  - Φ
+  - «
+  - Β
+  - ẞ
+  - ̄
+  - ש
+  - ד
+  - ב
+  - ר
+  - Ν
+  - ❧
+  - "\x7F"
+  - ᑕ
+  - ᗅ
+  - ꝯ
+  - +
+  - Μ
+  - W
+  mode: NFD
+description: Data for data for Paul’s exegesis.
+format: Alto-XML
+hands:
+  count: '1'
+  precision: exact
+language:
+- lat
+license:
+- name: CC-BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+production-software: eScriptorium + Kraken
+project-name: L'exegese Paulinienne
+project-website: https://16thexegesisdh.github.io/ReformingPaul/
+schema: https://htr-united.github.io/schema/2022-04-15/schema.json
+script:
+- iso: Latn
+script-type: only-typed
+time:
+  notAfter: '1400'
+  notBefore: '1600'
+title: Corpus-A
+transcription-guidelines: Our data follow SegmOnto segmentation standards (https://segmonto.github.io).
+url: https://github.com/16thExegesisDH/HTR-Corpus-C
+volume:
+- count: 3387687
+  metric: characters
+- count: 3084
+  metric: files
+- count: 94868
+  metric: lines
+- count: 21635
+  metric: regions
